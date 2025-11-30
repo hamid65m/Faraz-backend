@@ -48,7 +48,7 @@ pids/
 .cache/
 
 # Uploads directory (user-generated files - do not track)
-uploads/
+uploads/*
 
 !uploads/.gitkeep
 
