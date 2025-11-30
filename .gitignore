@@ -1,0 +1,96 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Build output
+dist/
+build/
+.tmp/
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+log/
+
+# Editor and IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache
+.npm
+
+# Runtime data
+pids/
+*.pid
+*.seed
+
+# Misc
+.sass-cache
+.cache/
+
+# Uploads directory (user-generated files - do not track)
+uploads/
+
+!uploads/.gitkeep
+
+# Local debug or state
+debug.log
+
+# Mac specific
+.DS_Store
+
+# Windows image file caches
+Thumbs.db
+
+# Test output
+test-output/
+
+# VSCode terminal history
+.history
+
+# Lock files that are added only at root and not to be committed if needed
+# (Keep package-lock.json, but here's an example if using pnpm)
+# pnpm-lock.yaml
+
+# Ignore local environment specific files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Ignore Docker files if you use local containers
+.dockerignore
+docker-compose.override.yml
+
+# Ignore coverage reporters and multimedia
+coverage/
+*.mp4
+*.mov
+
+# Add any additional project-specific files below
+# e.g. database files, key files, local build artifacts
+
+# Example: ignore database files
+*.db
+
+# Example: exclude a specific file from being ignored (uncomment if needed)
+# !.vscode/settings.json
